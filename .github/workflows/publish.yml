@@ -1,0 +1,44 @@
+name: Publish build
+
+# The source repo (which may be private) pushes a signed APK to the "incoming" branch.
+on:
+  push:
+    branches: [ incoming ]
+
+permissions:
+  contents: write
+
+concurrency: publish
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { path: incoming }
+      - uses: actions/checkout@v4
+        with: { ref: main, path: main }
+      - name: Create release and list it as a test build
+        run: |
+          cd incoming
+          NAME=$(python3 -c "import json;print(json.load(open('build.json'))['versionName'])")
+          FILE="kalam-$NAME.apk"
+          mv kalam.apk "$FILE"
+          URL="https://github.com/$GH_REPO/releases/download/v$NAME/$FILE"
+          SHA=$(sha256sum "$FILE" | cut -d' ' -f1) SIZE=$(stat -c %s "$FILE") URL="$URL" python3 - <<'PY'
+          import json, os
+          b = json.load(open("build.json"))
+          b |= {"url": os.environ["URL"], "sha256": os.environ["SHA"], "size": int(os.environ["SIZE"])}
+          json.dump(b, open("build.json", "w"), ensure_ascii=False)
+          open("notes.txt", "w").write(b["notes"])
+          PY
+          gh release create "v$NAME" "$FILE" --target main --title "Kalam $NAME" --notes-file notes.txt
+          cd ../main
+          python3 publish.py config.json ../incoming/build.json
+          git config user.name "kalam-build"
+          git config user.email "kalam-build@users.noreply.github.com"
+          git commit -am "Test build $NAME"
+          git push

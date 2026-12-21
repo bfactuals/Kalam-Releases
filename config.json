@@ -1,0 +1,24 @@
+{
+  "latest": {
+    "sendToEveryone": false,
+    "versionCode": 0,
+    "versionName": "",
+    "notes": "",
+    "url": "",
+    "sha256": "",
+    "size": 0
+  },
+  "everyone": null,
+  "links": {
+    "telegram": { "show": true, "url": "https://t.me/bfactuals" },
+    "instagram": { "show": true, "url": "https://instagram.com/bfactuals" },
+    "youtube": { "show": true, "url": "" }
+  },
+  "welcome": {
+    "show": true,
+    "title": "Join Kalam on Telegram",
+    "message": "New styles, updates and reel ideas are shared there first.",
+    "button": "Join channel",
+    "url": "https://t.me/bfactuals"
+  }
+}
