@@ -1,12 +1,12 @@
 {
   "latest": {
     "sendToEveryone": false,
-    "versionCode": 112,
-    "versionName": "3.0.12",
-    "notes": "Two fonts together, key words you choose, and artwork behind the text.\nChange the words, font, colour and background of a single scene or word.\nHear a voice before you choose it. Smart design in one tap. Layers and shapes.\nUpdates now install from inside the app.",
-    "url": "https://github.com/bfactuals/Kalam-Releases/releases/download/v3.0.12/kalam-3.0.12.apk",
-    "sha256": "2595be13839deea231ee3b86bb5f55870e552dcbfa7f4663e9f5782b4abfbde4",
-    "size": 26392495
+    "versionCode": 114,
+    "versionName": "3.0.14",
+    "notes": "ElevenLabs: all your voices now load, your own come first, and you can add any voice by its ID.\nClear messages when an ElevenLabs or Groq key needs a setting changed.",
+    "url": "https://github.com/bfactuals/Kalam-Releases/releases/download/v3.0.14/kalam-3.0.14.apk",
+    "sha256": "7d940c882c2045cb4d598b80cbefe18b7c2a4d41d1b2412aee74063daed8d322",
+    "size": 26397307
   },
   "everyone": null,
   "links": {
