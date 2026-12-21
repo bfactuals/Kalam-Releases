@@ -1,18 +1,27 @@
 {
   "latest": {
     "sendToEveryone": false,
-    "versionCode": 0,
-    "versionName": "",
-    "notes": "",
-    "url": "",
-    "sha256": "",
-    "size": 0
+    "versionCode": 112,
+    "versionName": "3.0.12",
+    "notes": "Two fonts together, key words you choose, and artwork behind the text.\nChange the words, font, colour and background of a single scene or word.\nHear a voice before you choose it. Smart design in one tap. Layers and shapes.\nUpdates now install from inside the app.",
+    "url": "https://github.com/bfactuals/Kalam-Releases/releases/download/v3.0.12/kalam-3.0.12.apk",
+    "sha256": "2595be13839deea231ee3b86bb5f55870e552dcbfa7f4663e9f5782b4abfbde4",
+    "size": 26392495
   },
   "everyone": null,
   "links": {
-    "telegram": { "show": true, "url": "https://t.me/bfactuals" },
-    "instagram": { "show": true, "url": "https://instagram.com/bfactuals" },
-    "youtube": { "show": true, "url": "" }
+    "telegram": {
+      "show": true,
+      "url": "https://t.me/bfactuals"
+    },
+    "instagram": {
+      "show": true,
+      "url": "https://instagram.com/bfactuals"
+    },
+    "youtube": {
+      "show": true,
+      "url": ""
+    }
   },
   "welcome": {
     "show": true,
