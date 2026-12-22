@@ -1,12 +1,12 @@
 {
   "latest": {
     "sendToEveryone": false,
-    "versionCode": 114,
-    "versionName": "3.0.14",
-    "notes": "ElevenLabs: all your voices now load, your own come first, and you can add any voice by its ID.\nClear messages when an ElevenLabs or Groq key needs a setting changed.",
-    "url": "https://github.com/bfactuals/Kalam-Releases/releases/download/v3.0.14/kalam-3.0.14.apk",
-    "sha256": "7d940c882c2045cb4d598b80cbefe18b7c2a4d41d1b2412aee74063daed8d322",
-    "size": 26397307
+    "versionCode": 116,
+    "versionName": "3.0.16",
+    "notes": "Caption a video: pick a video, Kalam takes its sound and writes captions that play over it.\nCaptions from any voice with Gemini, Groq, ElevenLabs or offline, in Hinglish, Hindi or English.\nImprove with AI: fix mistakes, a stronger first line, shorter, or change the language.\nVoice preview plays at once after the first time. Voices open on a tap, the screen is tidier.\nA sentence split over several scenes is now read in one breath.\nSettings reorganised. A plain writing page for the script.",
+    "url": "https://github.com/bfactuals/Kalam-Releases/releases/download/v3.0.16/kalam-3.0.16.apk",
+    "sha256": "0220f44fd01b3bfb0d8f6eb75e19510df351f496c2bd8cfac28aa1d1c0984931",
+    "size": 26427991
   },
   "everyone": null,
   "links": {
