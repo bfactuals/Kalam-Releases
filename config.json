@@ -1,12 +1,12 @@
 {
   "latest": {
     "sendToEveryone": false,
-    "versionCode": 116,
-    "versionName": "3.0.16",
-    "notes": "Caption a video: pick a video, Kalam takes its sound and writes captions that play over it.\nCaptions from any voice with Gemini, Groq, ElevenLabs or offline, in Hinglish, Hindi or English.\nImprove with AI: fix mistakes, a stronger first line, shorter, or change the language.\nVoice preview plays at once after the first time. Voices open on a tap, the screen is tidier.\nA sentence split over several scenes is now read in one breath.\nSettings reorganised. A plain writing page for the script.",
-    "url": "https://github.com/bfactuals/Kalam-Releases/releases/download/v3.0.16/kalam-3.0.16.apk",
-    "sha256": "0220f44fd01b3bfb0d8f6eb75e19510df351f496c2bd8cfac28aa1d1c0984931",
-    "size": 26427991
+    "versionCode": 138,
+    "versionName": "3.0.38",
+    "notes": "Fourteen new styles with words set close together and a different font for the key word.\nGive the opening its own style, change one scene, or pick a ready mix for the whole video.\nSFX that follow the movement by themselves, quieter under the voice. Turn them off or change them in Sound.\nNew timeline: words, photos, stickers, voice and music are always visible. Tap one to change it, hold it to move it.\nDeleting words or a piece of voice leaves its place empty. Nothing after it moves.\nSeveral photos and clips in one scene, cut anywhere, with new ways to come in, stand and leave. They keep clear of the words.\nMake stickers from your photos and let them come in with a spoken word.\nUse your own font files and save your own font pairs.\nExport only the captions on green, for other editing apps.\nTurning words and Magazine are fixed.",
+    "url": "https://github.com/bfactuals/Kalam-Releases/releases/download/v3.0.38/kalam-3.0.38.apk",
+    "sha256": "ae8f6f03deed8f08e6e99939260593fc247f44ac588a042588de2bdcbe720228",
+    "size": 28866610
   },
   "everyone": null,
   "links": {
