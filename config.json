@@ -1,0 +1,33 @@
+{
+  "latest": {
+    "sendToEveryone": false,
+    "versionCode": 138,
+    "versionName": "3.0.38",
+    "notes": "Fourteen new styles with words set close together and a different font for the key word.\nGive the opening its own style, change one scene, or pick a ready mix for the whole video.\nSFX that follow the movement by themselves, quieter under the voice. Turn them off or change them in Sound.\nNew timeline: words, photos, stickers, voice and music are always visible. Tap one to change it, hold it to move it.\nDeleting words or a piece of voice leaves its place empty. Nothing after it moves.\nSeveral photos and clips in one scene, cut anywhere, with new ways to come in, stand and leave. They keep clear of the words.\nMake stickers from your photos and let them come in with a spoken word.\nUse your own font files and save your own font pairs.\nExport only the captions on green, for other editing apps.\nTurning words and Magazine are fixed.",
+    "url": "https://github.com/bfactuals/Kalam-Releases/releases/download/v3.0.38/kalam-3.0.38.apk",
+    "sha256": "ae8f6f03deed8f08e6e99939260593fc247f44ac588a042588de2bdcbe720228",
+    "size": 28866610
+  },
+  "everyone": null,
+  "links": {
+    "telegram": {
+      "show": true,
+      "url": "https://t.me/bfactuals"
+    },
+    "instagram": {
+      "show": true,
+      "url": "https://instagram.com/bfactuals"
+    },
+    "youtube": {
+      "show": true,
+      "url": ""
+    }
+  },
+  "welcome": {
+    "show": true,
+    "title": "Join Kalam on Telegram",
+    "message": "New styles, updates and reel ideas are shared there first.",
+    "button": "Join channel",
+    "url": "https://t.me/bfactuals"
+  }
+}
