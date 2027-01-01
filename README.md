@@ -29,12 +29,16 @@ Likho, bolo ya video daalo. Kalam shabdon ko awaaz ke saath chalata hai, aur poo
 
 ## Kalam Pro
 
+<img src="images/3d-phone.jpg" width="300" align="right" alt="3D phone ke andar video">
+
 - Saare styles, fonts aur layouts
 - Video ya photo 3D phone ke andar, jo ghoomta aur palatta hai
 - Comment, chat, graph aur dusre cards
 - Baarish, barf, dhuaan aur roshni ke overlay
 - Apna style banao aur save karo
 - 1080p video, bina watermark
+
+<br clear="right">
 
 App lene ka tareeka [kalamapp.pages.dev](https://kalamapp.pages.dev) par hai. Android 8 ya usse naya chahiye.
 
