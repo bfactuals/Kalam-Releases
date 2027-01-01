@@ -27,6 +27,7 @@ Kalam reads `config.json` from here. Edit it on GitHub; phones pick the change u
 `config.json` में सबसे नीचे `pro` है। Quotes `" "` के बीच में लिखें, बाकी कुछ न बदलें।
 
 - `contact`: लोग Pro के लिए यहाँ लिखेंगे।
+  - `instagram`: username, जैसे `"the.vikashkr"`
   - `whatsapp`: नंबर, जैसे `"9876543210"`
   - `telegram`: आपका अपना username (channel नहीं), जैसे `"@username"`
   - `email`: Gmail पता
