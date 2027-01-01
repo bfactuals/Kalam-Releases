@@ -3,7 +3,7 @@
 <p align="center"><b>Hindi aur Hinglish me typography reels aur captions, seedha Android phone par.</b></p>
 
 <p align="center">
-  <a href="https://kalamapp.pages.dev"><b>App lo</b></a> &nbsp;·&nbsp;
+  <a href="https://kalamapp.pages.dev"><b>Buy now</b></a> &nbsp;·&nbsp;
   <a href="https://t.me/bfactuals">Telegram</a> &nbsp;·&nbsp;
   <a href="https://instagram.com/the.vikashkr">Instagram</a> &nbsp;·&nbsp;
   <a href="https://github.com/bfactuals/Kalam-Releases/stargazers"><img src="https://img.shields.io/github/stars/bfactuals/Kalam-Releases?label=Star&color=1f35b8" alt="Stars" align="center"></a>
@@ -13,9 +13,9 @@ Likho, bolo ya video daalo. Kalam shabdon ko awaaz ke saath chalata hai, aur poo
 
 | Styles | Captions | Effects |
 |:---:|:---:|:---:|
-| <img src="images/s-styles.jpg" width="230" alt="Styles chunne ki screen"> | <img src="images/s-captions.jpg" width="230" alt="Captions, har line apne time par"> | <img src="images/s-effects.jpg" width="230" alt="Shabd par 3D effect"> |
+| <img src="images/d-styles.jpg" width="230" alt="Styles chunne ki screen"> | <img src="images/d-captions.jpg" width="230" alt="Captions ke ready look"> | <img src="images/d-effects.jpg" width="230" alt="Shabd par 3D effect"> |
 | **Cards** (Pro) | **Overlay** (Pro) | **Animations** |
-| <img src="images/s-cards.jpg" width="230" alt="Comment, chat aur follow ke cards"> | <img src="images/s-rain.jpg" width="230" alt="Baarish ka overlay"> | <img src="images/s-anim.jpg" width="230" alt="Shabdon ke aane ki animations"> |
+| <img src="images/d-cards.jpg" width="230" alt="Comment, chat aur follow ke cards"> | <img src="images/d-overlay.jpg" width="230" alt="Baarish ka overlay"> | <img src="images/d-anim.jpg" width="230" alt="Shabdon ke aane ki animations"> |
 
 ## Kya kya hai
 
