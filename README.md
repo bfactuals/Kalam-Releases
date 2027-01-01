@@ -1,41 +1,45 @@
-# Kalam
+<h1 align="center">Kalam</h1>
 
-App downloads: [Releases](https://github.com/bfactuals/Kalam-Releases/releases)
+<p align="center"><b>Hindi aur Hinglish me typography reels aur captions, seedha Android phone par.</b></p>
 
-Kalam reads `config.json` from here. Edit it on GitHub; phones pick the change up within a few minutes. No new APK is needed.
+<p align="center">
+  <a href="https://kalamapp.pages.dev"><b>App lo</b></a> &nbsp;·&nbsp;
+  <a href="https://t.me/bfactuals">Telegram</a> &nbsp;·&nbsp;
+  <a href="https://instagram.com/the.vikashkr">Instagram</a> &nbsp;·&nbsp;
+  <a href="https://github.com/bfactuals/Kalam-Releases/stargazers"><img src="https://img.shields.io/github/stars/bfactuals/Kalam-Releases?label=Star&color=1f35b8" alt="Stars" align="center"></a>
+</p>
 
-## Update सबको भेजना / रोकना
+Likho, bolo ya video daalo. Kalam shabdon ko awaaz ke saath chalata hai, aur poori reel phone me hi ban jaati hai.
 
-हर नया build पहले सिर्फ testing वालों को मिलता है। Test करने के बाद `config.json` में यह बदलें:
+| Styles | Captions | Effects |
+|:---:|:---:|:---:|
+| <img src="images/s-styles.jpg" width="230" alt="Styles chunne ki screen"> | <img src="images/s-captions.jpg" width="230" alt="Captions, har line apne time par"> | <img src="images/s-effects.jpg" width="230" alt="Shabd par 3D effect"> |
+| **Cards** (Pro) | **Overlay** (Pro) | **Animations** |
+| <img src="images/s-cards.jpg" width="230" alt="Comment, chat aur follow ke cards"> | <img src="images/s-rain.jpg" width="230" alt="Baarish ka overlay"> | <img src="images/s-anim.jpg" width="230" alt="Shabdon ke aane ki animations"> |
 
-```
-"sendToEveryone": true
-```
+## Kya kya hai
 
-- `false`: सिर्फ उन phones को मिलेगा जिनमें testing on है। बाकी सब अपने पिछले version पर रहेंगे।
-- `true`: सबको app के अंदर update दिखेगा।
+- **Awaaz se captions.** Hindi, Hinglish aur English. Ek baar ke download ke baad bina internet ke chalte hain.
+- **170+ styles.** Shayari, gaana, facts, motivation. Ek tap me poori reel ka look badal jaata hai.
+- **Animations.** Shabd, photo aur camera, sab ki apni movement. Lagane se pehle chalti hui dikhti hai.
+- **Effects.** 3D, glow, metal, paani aur stitch jaise letters, kisi bhi shabd par.
+- **Awaaz ki safai.** Khaali jagah, "umm" aur do baar bola hua hatao. Peeche ka shor kam karo.
+- **Timeline.** Kaato, khisko, photo aur video upar rakho, gaana aur sound effects jodo.
+- **Tutorial.** Screen recording par tap, zoom, arrow aur blur ke nishaan.
 
-अपने phone पर testing on करने के लिए: Settings में version number को 7 बार दबाएँ।
+## Kalam Pro
 
-## Links और popup
+- Saare styles, fonts aur layouts
+- Video ya photo 3D phone ke andar, jo ghoomta aur palatta hai
+- Comment, chat, graph aur dusre cards
+- Baarish, barf, dhuaan aur roshni ke overlay
+- Apna style banao aur save karo
+- 1080p video, bina watermark
 
-- `links`: Telegram, Instagram, YouTube. `url` बदलें, या छिपाने के लिए `"show": false` करें। खाली `url` वाला link app में नहीं दिखता।
-- `welcome`: पहली बार app खोलने पर दिखने वाला popup। बंद करने के लिए `"show": false` करें।
+App lene ka tareeka [kalamapp.pages.dev](https://kalamapp.pages.dev) par hai. Android 8 ya usse naya chahiye.
 
-## Kalam Pro: daam और संपर्क
+## Star do
 
-`config.json` में सबसे नीचे `pro` है। Quotes `" "` के बीच में लिखें, बाकी कुछ न बदलें।
+Kalam pasand aaya? Upar daayin taraf **Star** dabao. Iske liye bas GitHub account chahiye.
 
-- `contact`: लोग Pro के लिए यहाँ लिखेंगे।
-  - `instagram`: username, जैसे `"the.vikashkr"`
-  - `whatsapp`: नंबर, जैसे `"9876543210"`
-  - `telegram`: आपका अपना username (channel नहीं), जैसे `"@username"`
-  - `email`: Gmail पता
-  - जो खाली हो वो app में नहीं दिखता। तीनों खाली हों तो ऊपर वाले Telegram और Instagram links दिखते हैं।
-- `upi`: UPI पता, जैसे `"naam@okaxis"`। खाली हो तो नहीं दिखता।
-- `plans`: daam। `note` में छोटी सी बात लिख सकते हैं।
-- `show`: `false` करने पर app में सब कुछ free हो जाता है और Pro कहीं नहीं दिखता।
-
-यह file सबको दिखती है, इसलिए वही नंबर या email डालें जो लोगों को देना है।
-
-`url`, `sha256`, `size` और `versionCode` अपने-आप भरते हैं, इन्हें न बदलें।
+<sub>App ki settings: [SETTINGS.md](SETTINGS.md)</sub>
