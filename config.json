@@ -29,5 +29,26 @@
     "message": "New styles, updates and reel ideas are shared there first.",
     "button": "Join channel",
     "url": "https://t.me/bfactuals"
+  },
+  "pro": {
+    "show": true,
+    "plans": [
+      {
+        "name": "1 month",
+        "price": "₹149",
+        "note": ""
+      },
+      {
+        "name": "1 year",
+        "price": "₹499",
+        "note": ""
+      }
+    ],
+    "upi": "",
+    "contact": {
+      "whatsapp": "",
+      "telegram": "",
+      "email": ""
+    }
   }
 }

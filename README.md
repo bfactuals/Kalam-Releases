@@ -22,4 +22,19 @@ Kalam reads `config.json` from here. Edit it on GitHub; phones pick the change u
 - `links`: Telegram, Instagram, YouTube. `url` बदलें, या छिपाने के लिए `"show": false` करें। खाली `url` वाला link app में नहीं दिखता।
 - `welcome`: पहली बार app खोलने पर दिखने वाला popup। बंद करने के लिए `"show": false` करें।
 
+## Kalam Pro: daam और संपर्क
+
+`config.json` में सबसे नीचे `pro` है। Quotes `" "` के बीच में लिखें, बाकी कुछ न बदलें।
+
+- `contact`: लोग Pro के लिए यहाँ लिखेंगे।
+  - `whatsapp`: नंबर, जैसे `"9876543210"`
+  - `telegram`: आपका अपना username (channel नहीं), जैसे `"@username"`
+  - `email`: Gmail पता
+  - जो खाली हो वो app में नहीं दिखता। तीनों खाली हों तो ऊपर वाले Telegram और Instagram links दिखते हैं।
+- `upi`: UPI पता, जैसे `"naam@okaxis"`। खाली हो तो नहीं दिखता।
+- `plans`: daam। `note` में छोटी सी बात लिख सकते हैं।
+- `show`: `false` करने पर app में सब कुछ free हो जाता है और Pro कहीं नहीं दिखता।
+
+यह file सबको दिखती है, इसलिए वही नंबर या email डालें जो लोगों को देना है।
+
 `url`, `sha256`, `size` और `versionCode` अपने-आप भरते हैं, इन्हें न बदलें।
