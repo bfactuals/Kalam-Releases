@@ -1,0 +1,42 @@
+[
+  {
+    "order": 1,
+    "id": "groq_api",
+    "title": "How to get a free API key",
+    "duration": "1:30",
+    "tag": "API",
+    "youtubeUrl": ""
+  },
+  {
+    "order": 2,
+    "id": "getting_started",
+    "title": "Kalam app quick tour",
+    "duration": "2:00",
+    "tag": "Basics",
+    "youtubeUrl": ""
+  },
+  {
+    "order": 3,
+    "id": "auto_captions",
+    "title": "Auto captions & timing sync",
+    "duration": "2:30",
+    "tag": "Captions",
+    "youtubeUrl": ""
+  },
+  {
+    "order": 4,
+    "id": "song_styles",
+    "title": "Using Song styles & Intro shapes",
+    "duration": "3:00",
+    "tag": "Styles",
+    "youtubeUrl": ""
+  },
+  {
+    "order": 5,
+    "id": "full_reel",
+    "title": "Full Y2K typography reel walkthrough",
+    "duration": "7:00",
+    "tag": "Full Guide",
+    "youtubeUrl": ""
+  }
+]
