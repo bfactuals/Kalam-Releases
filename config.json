@@ -43,18 +43,18 @@
     "plans": [
       {
         "name": "1 month",
-        "price": "₹149",
+        "price": "₹99",
         "note": ""
       },
       {
         "name": "1 year",
-        "price": "₹499",
+        "price": "₹399",
         "note": ""
       },
       {
         "name": "Lifetime",
-        "price": "₹799",
-        "note": ""
+        "price": "₹149",
+        "note": "Launch price · first 100 · normally ₹499"
       }
     ],
     "upi": "hellooupi@axl",
